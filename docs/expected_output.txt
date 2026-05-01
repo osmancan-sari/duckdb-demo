@@ -1,0 +1,18 @@
+Source counts:
+(50000,) orders
+(50,) products
+(1000,) customers
+
+Query: 65.1 ms
+country category        orders       revenue
+--------------------------------------------
+DE      Books            1,891  1,970,421.75
+FR      Books            1,813  1,856,692.32
+US      Books            1,850  1,844,720.68
+TR      Books            1,813  1,836,854.15
+UK      Books            1,700  1,748,985.59
+TR      Sports           2,242  1,504,880.41
+TR      Apparel          2,279  1,492,684.61
+FR      Apparel          2,220  1,466,724.00
+FR      Sports           2,202  1,449,304.71
+DE      Sports           2,156  1,442,708.26
